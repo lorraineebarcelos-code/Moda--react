@@ -1,0 +1,14 @@
+.modaButton {
+  border: 2px solid black;
+  border-radius: 6px;
+  height: 32px;
+  padding: 0 12px;
+  background-color: rgb(45, 193, 212);
+  cursor: pointer;
+  transition: border 0.2s ease, background-color 0.2s ease;
+}
+
+.modaButton:hover {
+  border: 1px solid white;
+  background-color: rgb(59, 203, 247);
+}
